@@ -23,6 +23,8 @@ export type Stage = {
   /** Rutas dentro de /public. Dejar en null hasta tener la foto real. */
   photos: (string | null)[];
   places: string[];
+  /** Si true, las fotos se muestran completas (object-fit: contain) en vez de recortadas. */
+  contain?: boolean;
 };
 
 export const stages: Stage[] = [
@@ -37,6 +39,7 @@ export const stages: Stage[] = [
     tagIcon: "pin",
     photos: ["/photos/macapo.jpeg"],
     places: ["Macapo"],
+    contain: true,
   },
   {
     label: "Empezar de nuevo",
@@ -70,6 +73,7 @@ export const stages: Stage[] = [
     tagIcon: "zap",
     photos: ["/photos/automatizacion.jpeg"],
     places: ["Automatización"],
+    contain: true,
   },
   {
     label: "Hoy",

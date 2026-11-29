@@ -18,7 +18,7 @@ export default function Story() {
           <article className="stage" key={s.title}>
             <div className={`pics${s.photos.length > 1 ? " two" : ""}`}>
               {s.photos.map((src, j) => (
-                <PhotoFrame key={j} src={src} alt={`${s.label}: ${s.places[j] ?? s.title}`} place={s.places[j] ?? s.label} />
+                <PhotoFrame key={j} src={src} alt={`${s.label}: ${s.places[j] ?? s.title}`} place={s.places[j] ?? s.label} contain={s.contain} />
               ))}
             </div>
             <span className="lab">{s.label}</span>
