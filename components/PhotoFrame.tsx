@@ -6,15 +6,14 @@ type Props = { src: string | null; alt: string; place: string; contain?: boolean
 /** Marco vertical con borde naranja luminoso. Muestra un espacio reservado hasta asignar la foto real en lib/content.ts. */
 export default function PhotoFrame({ src, alt, place, contain }: Props) {
   return (
-    <figure className="frame">
+    <figure className={`frame${contain ? " fluid" : ""}`}>
       {src ? (
-        <Image
-          src={src}
-          alt={alt}
-          fill
-          sizes="(max-width: 720px) 45vw, 220px"
-          style={{ objectFit: contain ? "contain" : "cover" }}
-        />
+        contain ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={src} alt={alt} />
+        ) : (
+          <Image src={src} alt={alt} fill sizes="(max-width: 720px) 45vw, 220px" />
+        )
       ) : (
         <div className="ph2">
           <Icon name="img" />

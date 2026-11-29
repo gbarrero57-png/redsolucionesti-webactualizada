@@ -72,6 +72,8 @@ h2{font:700 clamp(1.9rem,5.4vw,2.9rem)/1.12 Sora,sans-serif;letter-spacing:-.02e
 .pics{display:flex;justify-content:center;margin-bottom:26px}
 .frame{position:relative;width:min(46%,170px);aspect-ratio:3/4;border:1.5px solid rgba(253,125,39,.7);border-radius:20px;overflow:hidden;background:#140a06;box-shadow:0 0 36px -8px rgba(253,125,39,.55)}
 .frame img{object-fit:cover}
+.frame.fluid{aspect-ratio:unset;height:auto;background:transparent}
+.frame.fluid img{width:100%;height:auto;display:block;position:static}
 .ph2{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:8px;color:var(--mute)}
 .ph2 .ic{width:26px;height:26px}
 .ph2 small{font-size:.78rem}
