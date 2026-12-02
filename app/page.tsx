@@ -25,7 +25,7 @@ export default function Home() {
         <section className="block wrap" id="formulario">
           <div className="sh">
             <h2>Cuéntame <span className="hl">cómo trabajas</span></h2>
-            <p className="sub">Cinco preguntas rápidas y conversamos por WhatsApp sobre qué podemos mejorar.</p>
+            <p className="sub">Cinco preguntas rápidas y me pondré en contacto contigo para conversar sobre qué podemos mejorar.</p>
           </div>
           <ContactForm />
         </section>
