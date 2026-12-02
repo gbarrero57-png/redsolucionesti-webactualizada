@@ -1,12 +1,11 @@
 import Image from "next/image";
 import { Icon } from "./Icon";
 
-type Props = { src: string | null; alt: string; place: string; contain?: boolean };
+type Props = { src: string | null; alt: string; place: string; contain?: boolean; position?: string };
 
 /** Marco vertical con borde naranja luminoso. Muestra un espacio reservado hasta asignar la foto real en lib/content.ts. */
-export default function PhotoFrame({ src, alt, place, contain }: Props) {
-  return (
-    <figure className={`frame${contain ? " fluid" : ""}`}>
+export default function PhotoFrame({ src, alt, place, contain, position }: Props) {
+  const cls = ["frame", contain ? "fluid" : "", position ? `pos-${position}` : ""].filter(Boolean).join(" ");
       {src ? (
         contain ? (
           // eslint-disable-next-line @next/next/no-img-element

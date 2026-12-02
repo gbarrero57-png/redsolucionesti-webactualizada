@@ -73,7 +73,6 @@ export const stages: Stage[] = [
     tagIcon: "zap",
     photos: ["/photos/automatizacion.jpeg"],
     places: ["Automatización"],
-    contain: true,
   },
   {
     label: "Hoy",
