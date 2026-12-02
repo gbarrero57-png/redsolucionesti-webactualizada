@@ -49,8 +49,8 @@ export const stages: Stage[] = [
     ],
     tag: "Soporte técnico y TI",
     tagIcon: "job",
-    photos: ["/photos/peru.jpeg"],
-    places: ["Perú"],
+    photos: ["/photos/peru1.jpeg", "/photos/peru2.jpeg"],
+    places: ["Perú", "Perú"],
   },
   {
     label: "Ampliar la mirada",
@@ -71,8 +71,8 @@ export const stages: Stage[] = [
     ],
     tag: "Automatización e integración",
     tagIcon: "zap",
-    photos: ["/photos/automatizacion.jpeg"],
-    places: ["Automatización"],
+    photos: ["/photos/automatizacion.jpeg", "/photos/automatizacion2.jpeg"],
+    places: ["Automatización", "Automatización"],
   },
   {
     label: "Hoy",
@@ -82,8 +82,8 @@ export const stages: Stage[] = [
     ],
     tag: "Empresas y organizaciones sociales",
     tagIcon: "compass",
-    photos: ["/photos/hoy.jpeg"],
-    places: ["Hoy"],
+    photos: ["/photos/hoy.jpeg", "/photos/hoy2.jpeg"],
+    places: ["Hoy", "Hoy"],
   },
 ];
 
