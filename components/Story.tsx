@@ -9,7 +9,7 @@ export default function Story() {
     <section className="block wrap" id="historia">
       <div className="sh">
         <p className="kicker or">Mi historia real</p>
-        <h2>De Macapo al mundo de la <span className="hl">tecnología</span></h2>
+        <h2>Del pueblo al mundo de la <span className="hl">tecnología</span></h2>
         <p className="sub">Un camino que no fue recto, pero me enseñó a hacer que las cosas funcionen.</p>
       </div>
 
