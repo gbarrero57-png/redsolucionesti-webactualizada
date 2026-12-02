@@ -45,7 +45,7 @@ export const stages: Stage[] = [
     label: "Empezar de nuevo",
     title: "Una nueva vida en Perú",
     paragraphs: [
-      "Llegué a Perú a construir una nueva vida. Empecé en soporte técnico y TI para empresas de telecomunicaciones y, mientras trabajaba, seguí aprendiendo por mi cuenta: programación, herramientas y cómo usar la tecnología para resolver problemas reales.",
+      "Llegué a Perú con el propósito de construir una nueva vida. Mi camino profesional comenzó en soporte técnico y TI dentro del sector de telecomunicaciones. Esa experiencia despertó mi interés por la programación, la automatización y las posibilidades de la tecnología para resolver problemas reales.",
     ],
     tag: "Soporte técnico y TI",
     tagIcon: "job",
