@@ -8,7 +8,7 @@ export default function Hero() {
   const wa = waLink();
   return (
     <header className="hero wrap" id="top">
-      <p className="kicker">Gabriel Barrero · De Macapo a Lima</p>
+      <p className="kicker">Gabriel Barrero · technology for business</p>
       <p className="pill"><span>Automatización e IA para empresas</span></p>
       <h1>
         Automatizo lo repetitivo para que tú <span className="hl">recuperes tu tiempo</span>.
